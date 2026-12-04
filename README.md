@@ -6,9 +6,14 @@ For our final project in our Big Ideas Computing class, we were tasked with dete
 **Team Name:** Century III
 
 **Team Members:**
-  - **[Kelly Zheng Feng](https://github.com/Ankyct)**: [Bus Stops](https://github.com/Ankyct/best-neighborhood-pittsburgh/blob/fix-final/Kelly_busStops/BusStops.ipynb)
+  - **[Kelly Zheng Feng](https://github.com/Ankyct)**: [Bus Stops](https://github.com/Ankyct/best-neighborhood-pittsburgh/blob/fix-final/Kelly_busStops/BusStops.ipynb) 
   - **[Blake Mackay](https://github.com/blakescodedump)**: [Grocery Stores](https://github.com/Ankyct/best-neighborhood-pittsburgh/blob/fix-final/Blake_groceryStores/Supermarkets.ipynb)
   - **[Kristina Waddy-Anderson](https://github.com/blakescodedump)**: [Air Quality](https://github.com/Ankyct/best-neighborhood-pittsburgh/blob/fix-final/Kristina_airQuality/Air%20Quality.ipynb)
+
+**Member Emails**
+  - **Kelly Zheng Feng:** kez149@pitt.edu
+  - **Blake Mackay:** blm223@pitt.edu
+  - **Kristina Waddy-Anderson:** kbw38@pitt.edu
 
 **Class:** CMPINF 0011
 
