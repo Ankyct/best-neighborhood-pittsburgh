@@ -5,6 +5,8 @@ For our final project in our Big Ideas Computing class, we were tasked with dete
 ## Team and Class Information
 **Team Name:** Century III
 
+**Group Number:** 50
+
 **Team Members:**
   - **[Kelly Zheng Feng](https://github.com/Ankyct)**: [Bus Stops](https://github.com/Ankyct/best-neighborhood-pittsburgh/blob/fix-final/Kelly_busStops/BusStops.ipynb) 
   - **[Blake Mackay](https://github.com/blakescodedump)**: [Grocery Stores](https://github.com/Ankyct/best-neighborhood-pittsburgh/blob/fix-final/Blake_groceryStores/Supermarkets.ipynb)
